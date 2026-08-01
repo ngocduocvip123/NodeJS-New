@@ -1,0 +1,36 @@
+// SCSS Variables
+$bg-gradient-start: #0f172a;
+$bg-gradient-end: #1e293b;
+
+$primary-color: #0284c7;
+$primary-hover: #0369a1;
+$accent-color: #38bdf8;
+
+$text-main: #f8fafc;
+$text-muted: #94a3b8;
+
+$card-bg: rgba(30, 41, 59, 0.75);
+$card-border: rgba(255, 255, 255, 0.1);
+
+$error-bg: rgba(239, 68, 68, 0.2);
+$error-text: #f87171;
+$error-border: rgba(239, 68, 68, 0.4);
+
+$success-bg: rgba(34, 197, 94, 0.2);
+$success-text: #4ade80;
+$success-border: rgba(34, 197, 94, 0.4);
+
+// Mixins
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@mixin glassmorphism {
+    background: $card-bg;
+    backdrop-filter: blur(12px);
+    border: 1px solid $card-border;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,121 @@
+@use 'variables' as *;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, $bg-gradient-start 0%, $bg-gradient-end 100%);
+    min-height: 100vh;
+    @include flex-center;
+    color: $text-main;
+    padding: 20px;
+}
+
+.auth-card {
+    @include glassmorphism;
+    padding: 40px;
+    width: 100%;
+    max-width: 440px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 24px;
+        font-size: 26px;
+        color: $accent-color;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: $text-muted;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px 16px;
+            background: $bg-gradient-start;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 14px;
+            outline: none;
+            transition: all 0.3s ease;
+
+            &:focus {
+                border-color: $accent-color;
+                box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+            }
+        }
+
+        .row {
+            display: flex;
+            gap: 12px;
+
+            div {
+                flex: 1;
+            }
+        }
+    }
+
+    .btn-submit {
+        width: 100%;
+        padding: 12px;
+        background: $primary-color;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.3s ease;
+
+        &:hover {
+            background: $primary-hover;
+        }
+    }
+
+    .auth-footer {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+        font-size: 14px;
+
+        a {
+            color: $text-muted;
+            text-decoration: none;
+            transition: color 0.2s ease;
+
+            &:hover {
+                color: $accent-color;
+            }
+        }
+    }
+
+    .message {
+        margin-bottom: 20px;
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 14px;
+        text-align: center;
+
+        &.error {
+            background: $error-bg;
+            color: $error-text;
+            border: 1px solid $error-border;
+        }
+
+        &.success {
+            background: $success-bg;
+            color: $success-text;
+            border: 1px solid $success-border;
+        }
+    }
+}

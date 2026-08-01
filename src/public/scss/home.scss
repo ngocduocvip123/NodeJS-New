@@ -1,0 +1,98 @@
+@use 'variables' as *;
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, $bg-gradient-start 0%, $bg-gradient-end 100%);
+    min-height: 100vh;
+    color: $text-main;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+    .logo {
+        font-size: 24px;
+        font-weight: 700;
+        color: $accent-color;
+    }
+
+    .nav-actions {
+        display: flex;
+        gap: 12px;
+    }
+
+    .btn-login {
+        display: inline-block;
+        padding: 10px 22px;
+        background: transparent;
+        border: 1px solid $accent-color;
+        color: $accent-color;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+
+        &:hover {
+            background: rgba(56, 189, 248, 0.1);
+        }
+    }
+
+    .btn-register {
+        display: inline-block;
+        padding: 10px 22px;
+        background: $primary-color;
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+
+        &:hover {
+            background: $primary-hover;
+            transform: translateY(-2px);
+        }
+    }
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: calc(100vh - 100px);
+    padding: 20px;
+
+    h1 {
+        font-size: 48px;
+        margin-bottom: 16px;
+        background: linear-gradient(to right, $accent-color, #818cf8);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    p {
+        font-size: 18px;
+        color: $text-muted;
+        max-width: 600px;
+        margin-bottom: 32px;
+    }
+
+    .cta-group {
+        display: flex;
+        gap: 16px;
+    }
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký tài khoản</title>
+    <link rel="stylesheet" href="/css/auth.css">
+</head>
+<body>
+    <div class="auth-card">
+        <h2>Đăng Ký Tài Khoản</h2>
+
+        <% if (typeof message !== 'undefined' && message) { %>
+            <div class="message <%= errCode === 0 ? 'success' : 'error' %>">
+                <%= message %>
+            </div>
+        <% } %>
+
+        <form action="/register" method="POST">
+            <div class="form-group">
+                <div class="row">
+                    <div>
+                        <label for="firstName">Họ</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="Nguyễn" required>
+                    </div>
+                    <div>
+                        <label for="lastName">Tên</label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Văn A" required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="nhap.email@gmail.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Đăng ký ngay</button>
+        </form>
+
+        <div class="auth-footer">
+            <a href="/login">Đã có tài khoản? Đăng nhập</a>
+            <a href="/">Trang chủ</a>
+        </div>
+    </div>
+</body>
+</html>
